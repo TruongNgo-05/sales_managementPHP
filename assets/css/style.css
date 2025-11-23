@@ -1,0 +1,161 @@
+/* Reset nhẹ */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky; /* Giữ cố định khi cuộn */
+  top: 0; /* Dính sát mép trên */
+  z-index: 9999; /* Đè lên các phần khác */
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: #212529; /* Giữ màu khi sticky*/
+}
+.navbar-brand {
+  font-weight: bold;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+.navbar-nav .nav-link {
+  font-weight: 500;
+}
+.navbar-nav .nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* Carousel Banner */
+.carousel-item img {
+  border-radius: 10px;
+}
+.carousel-caption h5 {
+  font-size: 28px;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* Card sản phẩm */
+.card {
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+.card img {
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  height: 40px;
+  overflow: hidden;
+}
+.card .btn {
+  font-size: 14px;
+  padding: 5px 10px;
+}
+
+/* Nút */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+.btn-success {
+  background-color: #28a745;
+  border: none;
+}
+.btn-success:hover {
+  background-color: #218838;
+}
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+.btn-danger:hover {
+  background-color: #bb2d3b;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  border-top: 3px solid #ffc107;
+}
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Form */
+form .form-control {
+  border-radius: 6px;
+}
+form button {
+  border-radius: 6px;
+}
+
+/* Giỏ hàng */
+.table {
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.table th {
+  background: #343a40;
+  color: #fff;
+  text-align: center;
+}
+.table td {
+  vertical-align: middle;
+  text-align: center;
+}
+/* Dark Mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .navbar {
+  background-color: #1f1f1f !important;
+}
+body.dark-mode .navbar .nav-link {
+  color: #ccc !important;
+}
+body.dark-mode .navbar .nav-link:hover {
+  color: #ffc107 !important;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #ddd;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+body.dark-mode .card:hover {
+  box-shadow: 0 6px 15px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .table {
+  background-color: #1f1f1f;
+  color: #eee;
+}
+body.dark-mode .table th {
+  background-color: #333;
+  color: #fff;
+}
+body.dark-mode .table td {
+  color: #ddd;
+}
+
+body.dark-mode footer {
+  background-color: #1f1f1f;
+  border-top: 3px solid #ffc107;
+  color: #bbb;
+}
